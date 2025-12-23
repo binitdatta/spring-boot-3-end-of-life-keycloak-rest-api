@@ -1,0 +1,12 @@
+server:
+  port: 9034
+
+eol:
+  base-url: https://endoflife.date
+  product-path: /api/v1/products/keycloak/
+
+  # new properties for generic lifecycle endpoints
+  api-template: /api/v1/products/{product}/
+  products-index-path: /api/v1/products/
+  default-inactive-count: 2
+  cache-ttl-seconds: 3600
